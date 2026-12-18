@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Savora — fresh ingredients, memorable meals, and warm hospitality.">
+  <title>Savora | Food made memorable</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#top">savora<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#reviews">Reviews</a>
+        <a class="nav-cta" href="#reservation">Book a table</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <p class="eyebrow light">GOOD FOOD. GOOD MOOD.</p>
+        <h1>Food made<br><em>memorable.</em></h1>
+        <p class="hero-copy">A little taste of comfort, a touch of creativity, and a whole lot of love on every plate.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore our menu</a>
+          <a class="text-link light-link" href="#story">Discover Savora <span>↗</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span>✳</span> Fresh ingredients, always</div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="container intro-grid">
+        <div class="intro-image">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="Beautifully arranged restaurant dining table">
+          <div class="image-stamp">Made with<br><strong>love</strong> & flavour</div>
+        </div>
+        <div class="intro-copy">
+          <p class="eyebrow">A SEAT AT OUR TABLE</p>
+          <h2>More than a meal.<br><em>It's a feeling.</em></h2>
+          <p>At Savora, we believe the best moments happen around a table. We bring together fresh ingredients, thoughtful recipes, and warm hospitality to make every visit feel special.</p>
+          <p>Come as you are, bring your favourite people, and let us take care of the rest.</p>
+          <a class="text-link" href="#reservation">Come dine with us <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">A FEW HOUSE FAVOURITES</p><h2>Made to be <em>loved.</em></h2></div>
+          <p>Freshly prepared, full of flavour, and always worth sharing.</p>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter menu items">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="mains">Mains</button>
+          <button class="filter-button" data-filter="small-plates">Small plates</button>
+          <button class="filter-button" data-filter="desserts">Desserts</button>
+        </div>
+        <div class="menu-grid">
+          <article class="food-card" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=85" alt="Pasta with fresh herbs">
+            <div class="food-info"><div><h3>Garden pesto pasta</h3><p>Fresh basil, parmesan, toasted pine nuts</p></div><strong>₹320</strong></div>
+          </article>
+          <article class="food-card" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=85" alt="Gourmet burger with fries">
+            <div class="food-info"><div><h3>The Savora burger</h3><p>House sauce, crisp lettuce, golden fries</p></div><strong>₹380</strong></div>
+          </article>
+          <article class="food-card" data-category="small-plates">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh salad bowl">
+            <div class="food-info"><div><h3>Harvest bowl</h3><p>Seasonal greens, avocado, citrus dressing</p></div><strong>₹260</strong></div>
+          </article>
+          <article class="food-card" data-category="small-plates">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=800&q=85" alt="Freshly baked pizza">
+            <div class="food-info"><div><h3>Classic margherita</h3><p>Tomato, mozzarella, fragrant basil</p></div><strong>₹350</strong></div>
+          </article>
+          <article class="food-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="Chocolate layer cake">
+            <div class="food-info"><div><h3>Chocolate celebration</h3><p>Rich cocoa, soft sponge, cream</p></div><strong>₹190</strong></div>
+          </article>
+          <article class="food-card" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85" alt="Ice cream dessert">
+            <div class="food-info"><div><h3>Sunday scoop</h3><p>Two scoops of our seasonal favourite</p></div><strong>₹160</strong></div>
+          </article>
+        </div>
+        <p class="menu-footnote">A sample menu for this demo website. Items and prices can be customised.</p>
+      </div>
+    </section>
+
+    <section class="quote-band">
+      <div class="container quote-content"><span>“</span><p>There is no sincerer love than the love of food.</p><small>— George Bernard Shaw</small></div>
+    </section>
+
+    <section class="reviews section-pad" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">KIND WORDS</p><h2>Love from our <em>guests.</em></h2></div>
+          <p>Good food tastes even better when it's shared.</p>
+        </div>
+        <div class="review-grid">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“A lovely place to slow down, enjoy a great meal, and catch up with friends. The atmosphere is wonderful.”</p><strong>— Ananya R.</strong></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“Beautiful presentation and delicious flavours. The team made us feel welcome from the moment we arrived.”</p><strong>— Rohan M.</strong></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“The perfect spot for a relaxed dinner. Definitely coming back to try more from the menu!”</p><strong>— Meera S.</strong></article>
+        </div>
+        <p class="menu-footnote">Sample testimonials created for this portfolio project.</p>
+      </div>
+    </section>
+
+    <section class="reservation section-pad" id="reservation">
+      <div class="container reservation-grid">
+        <div class="reservation-copy">
+          <p class="eyebrow light">YOUR TABLE IS WAITING</p>
+          <h2>Make it a<br><em>date.</em></h2>
+          <p>Planning a catch-up, a celebration, or just a lovely meal? Send us a reservation request.</p>
+          <div class="contact-line"><span>✉</span> hello@savora.example</div>
+          <div class="contact-line"><span>⌖</span> 24 Garden Lane, Bengaluru</div>
+        </div>
+        <form class="reservation-form" id="reservationForm">
+          <h3>Book a table</h3>
+          <div class="form-row">
+            <label>Your name<input type="text" id="guestName" placeholder="Name" required></label>
+            <label>Phone number<input type="tel" id="guestPhone" placeholder="10-digit number" pattern="[0-9]{10}" required></label>
+          </div>
+          <div class="form-row">
+            <label>Date<input type="date" id="bookingDate" required></label>
+            <label>Guests<select id="guestCount" required><option value="">Select</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></label>
+          </div>
+          <label>Special request <textarea id="guestNote" rows="3" placeholder="Anything we should know? (optional)"></textarea></label>
+          <button class="button button-primary submit-button" type="submit">Send request <span>↗</span></button>
+          <p class="form-message" id="formMessage" aria-live="polite"></p>
+          <small class="form-disclaimer">Demo only: this form validates in your browser and does not send or store a real booking.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="logo footer-logo" href="#top">savora<span>.</span></a>
+      <p>Good food. Good mood. Good company.</p>
+      <div class="footer-links"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#reservation">Reservations</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Savora Restaurant</span><span>Designed with care.</span></div>
+  </footer>
+</body>
+</html>
